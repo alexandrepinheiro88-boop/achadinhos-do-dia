@@ -51,6 +51,7 @@
     });
     grade.innerHTML = visiveis.map(function (p) {
       return '<article class="cartao">' +
+        (p.imagem ? '<a class="foto" href="' + escapar(linkSeguro(p.link_afiliado)) + '" target="_blank" rel="noopener sponsored"><img src="' + escapar(linkSeguro(p.imagem)) + '" alt="' + escapar(p.nome) + '" loading="lazy"></a>' : "") +
         '<span class="ambiente">' + escapar(p.categoria || "Casa") + "</span>" +
         "<h2>" + escapar(p.nome) + "</h2>" +
         "<p>" + escapar(p.descricao || "") + "</p>" +
